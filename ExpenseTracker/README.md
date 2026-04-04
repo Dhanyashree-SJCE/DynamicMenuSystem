@@ -7,7 +7,7 @@ It helps users record and manage their daily expenses efficiently.
 
 ---
 
-## 🎯 Features
+##  Features
 
 * Add and manage expenses
 * View all expenses
@@ -19,7 +19,7 @@ It helps users record and manage their daily expenses efficiently.
 
 ---
 
-## 🧠 OOP Concepts Used
+##  OOP Concepts Used
 
 * **Encapsulation** → Private variables with getters
 * **Inheritance** → FoodExpense and TravelExpense extend Expense
@@ -28,23 +28,38 @@ It helps users record and manage their daily expenses efficiently.
 
 ---
 
-## 📦 Project Structure
+##  Project Structure
 
 ```
-Task18/
+OOPSTASK/
  └── ExpenseTracker/
       ├── src/
-           ├── model/
-           ├── manager/
-           ├── user/
-           ├── category/
-           ├── payment/
-           └── main/
+      │    ├── model/        (package model)
+      │    │     ├── Expense.java
+      │    │     ├── FoodExpense.java
+      │    │     └── TravelExpense.java
+      │    │
+      │    ├── manager/      (package manager)
+      │    │     └── ExpenseManager.java
+      │    │
+      │    ├── user/         (package user)
+      │    │     └── User.java
+      │    │
+      │    ├── category/     (package category)
+      │    │     └── Category.java
+      │    │
+      │    ├── payment/      (package payment)
+      │    │     └── PaymentMethod.java
+      │    │
+      │    └── main/         (package main)
+      │          └── ExpenseTrackerTest.java
+      │
+      └── README.md
 ```
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Open project in VS Code
 2. Compile all files
@@ -83,6 +98,4 @@ Total: 300.0
 
 ---
 
-## 👩‍💻 Author
 
-Dhanyashree N
